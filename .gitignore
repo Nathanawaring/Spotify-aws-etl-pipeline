@@ -1,0 +1,23 @@
+# --- Python & Virtual Environment ---
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+
+# --- Security & Spotify Authentication Tokens ---
+.cache
+.cache-*
+tokens.json
+secrets.py
+.env
+
+# --- Local Dependency Build Files ---
+Spotipy-layer.zip
+
+pull_and_transform_data.py
+python/
+.env
